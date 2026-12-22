@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21 01:57:04",
+  "timestamp": "2026-12-22 03:45:58",
   "version": "DG AI Sentinel V4.0 Wargame Data Engine",
   "categories": {
     "cat1_taifex_night": {
@@ -7,19 +7,19 @@
       "night_futures": {
         "symbol": "WTX&.TW",
         "name": "台指期夜盤",
-        "price": 39571.0,
-        "change": 842.0,
-        "change_pct": 2.17,
+        "price": 39880.0,
+        "change": -12.0,
+        "change_pct": -0.03,
         "status": "success",
-        "updated_at": "2026-12-21 01:56"
+        "updated_at": "2026-12-22 03:45"
       },
       "institutional_oi": {
-        "foreign_net_oi": -104631,
-        "foreign_net_change": -2883,
-        "invest_trust_net_oi": 100549,
-        "dealer_net_oi": -2171,
-        "foreign_spot_buy_sell_amt": 207.71,
-        "summary_assessment": "外資期貨淨未平倉 -104,631 口 (單日變化 -2,883 口)，現貨買賣超 +207.71 億元，日夜盤多空對沖監控中。"
+        "foreign_net_oi": -107488,
+        "foreign_net_change": -2619,
+        "invest_trust_net_oi": 102386,
+        "dealer_net_oi": -3280,
+        "foreign_spot_buy_sell_amt": 505.59,
+        "summary_assessment": "外資期貨淨未平倉 -107,488 口 (單日變化 -2,619 口)，現貨買賣超 +505.59 億元，日夜盤多空對沖監控中。"
       }
     },
     "cat2_us_stocks": {
@@ -28,166 +28,166 @@
         "sp500": {
           "symbol": "^GSPC",
           "name": "標普500指數 (S&P 500)",
-          "price": 7301.33,
-          "change": 104.73,
-          "change_pct": 1.46,
+          "price": 7349.16,
+          "change": 47.83,
+          "change_pct": 0.66,
           "status": "success",
-          "updated_at": "2026-12-21 01:57"
+          "updated_at": "2026-12-22 03:45"
         },
         "nasdaq": {
           "symbol": "^IXIC",
           "name": "那斯達克綜合指數 (Nasdaq)",
-          "price": 24888.18,
-          "change": 468.0,
-          "change_pct": 1.92,
+          "price": 25017.28,
+          "change": 129.1,
+          "change_pct": 0.52,
           "status": "success",
-          "updated_at": "2026-12-21 01:57"
+          "updated_at": "2026-12-22 03:45"
         },
         "sox": {
           "symbol": "^SOX",
           "name": "費城半導體指數 (SOX)",
-          "price": 10194.41,
-          "change": 14.38,
-          "change_pct": 0.14,
+          "price": 10125.62,
+          "change": -68.79,
+          "change_pct": -0.67,
           "status": "success",
-          "updated_at": "2026-12-21 01:57"
+          "updated_at": "2026-12-22 03:45"
         },
         "dow_jones": {
           "symbol": "^DJI",
           "name": "道瓊工業指數 (Dow Jones)",
-          "price": 49574.63,
-          "change": 600.84,
-          "change_pct": 1.23,
+          "price": 49799.83,
+          "change": 225.2,
+          "change_pct": 0.45,
           "status": "success",
-          "updated_at": "2026-12-21 01:57"
+          "updated_at": "2026-12-22 03:45"
         }
       },
       "tech_leaders": {
         "tsm_adr": {
           "symbol": "TSM",
           "name": "台積電 ADR (TSM)",
-          "price": 355.06,
-          "change": -2.01,
-          "change_pct": -0.56,
+          "price": 358.04,
+          "change": 2.98,
+          "change_pct": 0.84,
           "status": "success",
-          "updated_at": "2026-12-21 01:57"
+          "updated_at": "2026-12-22 03:45"
         },
         "nvda": {
           "symbol": "NVDA",
           "name": "輝達 (NVIDIA)",
-          "price": 141.22,
-          "change": 3.45,
-          "change_pct": 2.5,
+          "price": 141.44,
+          "change": 0.22,
+          "change_pct": 0.16,
           "status": "success",
-          "updated_at": "2026-12-21 01:57"
+          "updated_at": "2026-12-22 03:45"
         },
-        "tsm_adr_implied_twd": 2347.1,
-        "tsm_adr_premium_pct": 8.91,
-        "tsmc_tw_price": 2155.0
+        "tsm_adr_implied_twd": 2368.4,
+        "tsm_adr_premium_pct": 9.14,
+        "tsmc_tw_price": 2170.0
       },
-      "summary_assessment": "費半收 10194.41 (0.14%)，台積電 ADR 溢價 8.91%，半導體與 AI 供應鏈動能明確。"
+      "summary_assessment": "費半收 10125.62 (-0.67%)，台積電 ADR 溢價 9.14%，半導體與 AI 供應鏈動能明確。"
     },
     "cat3_macro_black_swan": {
       "category": "3. 宏觀黑天鵝與外匯殖利率 (Macro VIX, Yields & Forex)",
       "vix": {
         "symbol": "^VIX",
         "name": "CBOE 恐慌指數 (VIX)",
-        "price": 17.39,
-        "change": -2.99,
-        "change_pct": -14.67,
+        "price": 17.0,
+        "change": -0.39,
+        "change_pct": -2.24,
         "status": "success",
-        "updated_at": "2026-12-21 01:57"
+        "updated_at": "2026-12-22 03:45"
       },
       "usd_twd": {
         "symbol": "TWD=X",
         "name": "美元兌新台幣匯率 (USD/TWD)",
-        "price": 33.052,
-        "change": -0.047,
-        "change_pct": -0.14,
+        "price": 33.074,
+        "change": -0.03,
+        "change_pct": -0.09,
         "status": "success",
-        "updated_at": "2026-12-21 01:57"
+        "updated_at": "2026-12-22 03:45"
       },
       "us10y_yield": {
         "symbol": "^TNX",
         "name": "美國10年期公債殖利率 (US 10Y Yield)",
-        "price": 4.98,
-        "change": 0.01,
-        "change_pct": 0.16,
+        "price": 5.01,
+        "change": 0.03,
+        "change_pct": 0.62,
         "status": "success",
-        "updated_at": "2026-12-21 01:57"
+        "updated_at": "2026-12-22 03:45"
       },
       "status_alerts": {
         "vix_status": "安全區間 (平穩)",
         "forex_status": "新台幣急貶壓力"
       },
-      "summary_assessment": "當前 VIX 17.39 (安全區間 (平穩))，匯率 33.052 (新台幣急貶壓力)，宏觀環境穩定無黑天鵝風險。"
+      "summary_assessment": "當前 VIX 17.0 (安全區間 (平穩))，匯率 33.074 (新台幣急貶壓力)，宏觀環境穩定無黑天鵝風險。"
     },
     "cat4_taiwan_margin": {
       "category": "4. 台股市場盤後融資變化與籌碼壓力 (Taiwan Margin Trading Balance)",
       "margin_analysis": {
-        "market_margin_maintenance_rate": 170.76,
-        "market_margin_maintenance_status": "安全穩健 (>165.76%)",
-        "market_daily_margin_balance_twd": 4219.64,
-        "market_daily_margin_change_twd": -25.62,
+        "market_margin_maintenance_rate": 166.81,
+        "market_margin_maintenance_status": "安全穩健 (>161.81%)",
+        "market_daily_margin_balance_twd": 4240.06,
+        "market_daily_margin_change_twd": 20.33,
         "stocks_margin": {
           "0056": {
             "symbol": "0056",
             "name": "元大高股息 ETF",
-            "margin_shares_balance": 9816,
-            "margin_shares_daily_change": -64,
-            "short_shares_balance": 41,
-            "short_shares_daily_change": -26
+            "margin_shares_balance": 9759,
+            "margin_shares_daily_change": -57,
+            "short_shares_balance": 44,
+            "short_shares_daily_change": 3
           },
           "00878": {
             "symbol": "00878",
             "name": "國泰永續高息 ETF",
-            "margin_shares_balance": 12712,
-            "margin_shares_daily_change": -203,
+            "margin_shares_balance": 12579,
+            "margin_shares_daily_change": -133,
             "short_shares_balance": 33,
-            "short_shares_daily_change": -3
+            "short_shares_daily_change": 0
           },
           "00919": {
             "symbol": "00919",
             "name": "群益台灣精選高息 ETF",
-            "margin_shares_balance": 27854,
-            "margin_shares_daily_change": -1399,
-            "short_shares_balance": 30,
-            "short_shares_daily_change": 7
+            "margin_shares_balance": 26955,
+            "margin_shares_daily_change": -899,
+            "short_shares_balance": 32,
+            "short_shares_daily_change": 2
           },
           "2330": {
             "symbol": "2330",
             "name": "台積電",
-            "margin_shares_balance": 27964,
-            "margin_shares_daily_change": -632,
-            "short_shares_balance": 18,
-            "short_shares_daily_change": 13
+            "margin_shares_balance": 27413,
+            "margin_shares_daily_change": -551,
+            "short_shares_balance": 26,
+            "short_shares_daily_change": 8
           },
           "2454": {
             "symbol": "2454",
             "name": "聯發科",
-            "margin_shares_balance": 10873,
-            "margin_shares_daily_change": -237,
-            "short_shares_balance": 27,
-            "short_shares_daily_change": 4
+            "margin_shares_balance": 10689,
+            "margin_shares_daily_change": -185,
+            "short_shares_balance": 35,
+            "short_shares_daily_change": 8
           },
           "3037": {
             "symbol": "3037",
             "name": "欣興",
-            "margin_shares_balance": 29388,
-            "margin_shares_daily_change": -889,
-            "short_shares_balance": 378,
-            "short_shares_daily_change": 74
+            "margin_shares_balance": 29311,
+            "margin_shares_daily_change": -79,
+            "short_shares_balance": 398,
+            "short_shares_daily_change": 20
           }
         },
         "core_flagship_margin": {
           "symbol": "00919",
           "name": "群益台灣精選高息 ETF",
-          "margin_shares_balance": 27854,
-          "margin_shares_daily_change": -1399,
-          "short_shares_balance": 30,
-          "short_shares_daily_change": 7
+          "margin_shares_balance": 26955,
+          "margin_shares_daily_change": -899,
+          "short_shares_balance": 32,
+          "short_shares_daily_change": 2
         },
-        "summary_assessment": "大盤融資餘額 4219.64 億元 (單日變化 -25.62 億)，整體維持率 170.76% 安全穩健。"
+        "summary_assessment": "大盤融資餘額 4240.06 億元 (單日變化 +20.33 億)，整體維持率 166.81% 安全穩健。"
       }
     }
   },
@@ -195,56 +195,56 @@
     "00919": {
       "symbol": "00919",
       "name": "群益精選高息",
-      "price": 26.23,
-      "change": 0.59,
-      "change_pct": 2.3,
+      "price": 26.29,
+      "change": 0.65,
+      "change_pct": 2.54,
       "status": "success",
-      "updated_at": "2026-12-21 01:57"
+      "updated_at": "2026-12-22 03:45"
     },
     "2330": {
       "symbol": "2330",
       "name": "台積電",
-      "price": 2155.0,
-      "change": 30.0,
-      "change_pct": 1.41,
+      "price": 2170.0,
+      "change": -25.0,
+      "change_pct": -1.14,
       "status": "success",
-      "updated_at": "2026-12-21 01:57"
+      "updated_at": "2026-12-22 03:45"
     },
     "2454": {
       "symbol": "2454",
       "name": "聯發科",
-      "price": 3745.0,
-      "change": 115.0,
-      "change_pct": 3.17,
+      "price": 3805.0,
+      "change": -25.0,
+      "change_pct": -0.65,
       "status": "success",
-      "updated_at": "2026-12-21 01:57"
+      "updated_at": "2026-12-22 03:45"
     },
     "3037": {
       "symbol": "3037",
       "name": "欣興",
-      "price": 628.0,
-      "change": -5.0,
-      "change_pct": -0.79,
+      "price": 606.0,
+      "change": -45.0,
+      "change_pct": -6.91,
       "status": "success",
-      "updated_at": "2026-12-21 01:57"
+      "updated_at": "2026-12-22 03:45"
     },
     "0056": {
       "symbol": "0056",
       "name": "元大高股息",
-      "price": 45.55,
-      "change": 0.58,
-      "change_pct": 1.29,
+      "price": 45.78,
+      "change": 0.81,
+      "change_pct": 1.8,
       "status": "success",
-      "updated_at": "2026-12-21 01:57"
+      "updated_at": "2026-12-22 03:45"
     },
     "00878": {
       "symbol": "00878",
       "name": "國泰永續高息",
-      "price": 28.17,
-      "change": 0.51,
-      "change_pct": 1.84,
+      "price": 28.24,
+      "change": 0.58,
+      "change_pct": 2.1,
       "status": "success",
-      "updated_at": "2026-12-21 01:57"
+      "updated_at": "2026-12-22 03:45"
     }
   }
 }
